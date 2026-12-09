@@ -1,2 +1,5 @@
-# yohacu-site
-Official website of yohacu.
+# yohacu.
+
+暮らしに、余白をつくる。
+
+公式サイトの静的HTML/CSSです。いつきろの紹介、プライバシーポリシー（準備稿）、サポート情報を掲載しています。
