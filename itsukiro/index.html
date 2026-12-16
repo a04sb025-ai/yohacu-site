@@ -52,6 +52,41 @@ header{border-color:#dedfd6}header .wrap{padding-block:19px}.wordmark{font-weigh
 .visual{aspect-ratio:5/4;min-height:0;background:#e5e1d7;border-radius:2px;margin:0;display:block}
 .hero-photo{position:static;display:block;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.9)}
 @media(max-width:760px){.visual{width:100%;aspect-ratio:5/4;min-height:0}}
+
+/* A real-life maintenance story, with photography and record history kept separate. */
+.care-story{background:#fff;border-block:1px solid var(--line);padding-block:clamp(60px,9vw,105px)}
+.care-story .care-intro{max-width:780px;margin-bottom:clamp(28px,5vw,54px)}
+.care-story .care-intro .desc{max-width:42em}
+.care-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,72px);align-items:center}
+.care-photo{margin:0;min-width:0}
+.care-photo img{display:block;width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 58%;background:#e7e5de}
+.care-photo figcaption{margin-top:13px;color:var(--muted);font-size:13px}
+.care-record{min-width:0;padding:clamp(20px,3.4vw,37px);background:#f4f5ef;border:1px solid #dfe4d9}
+.care-record .care-label{font-size:12px;color:var(--muted);margin:0 0 5px}
+.care-record h3{font-size:22px;margin:0 0 14px}
+.care-elapsed{font-size:clamp(46px,6vw,70px);color:var(--green);font-weight:650;letter-spacing:-.065em;line-height:1.1;margin:0 0 12px}
+.care-elapsed span{font-size:.36em;letter-spacing:0;margin-left:5px}
+.care-record .care-thought{font-size:15px;font-weight:600;margin-bottom:22px;color:var(--ink)}
+.care-history{border-top:1px solid #cdd8ca;padding-top:17px}
+.care-history h4{font-size:13px;font-weight:650;margin:0 0 15px}
+.care-timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0;padding:0}
+.care-timeline li{position:relative;text-align:center;min-width:0;padding-top:0}
+.care-timeline li:after{position:absolute;content:"";left:50%;width:100%;top:7px;border-top:1px solid #91a88e}
+.care-timeline li:nth-last-child(2):after{border-top:1px dashed #91a88e}
+.care-timeline li:last-child:after{display:none}
+.care-timeline .point{position:relative;z-index:1;display:block;margin:0 auto 8px;width:15px;height:15px;border:3px solid #f4f5ef;border-radius:50%;background:#3f7551;box-shadow:0 0 0 1px #8ea88e}
+.care-timeline li:last-child .point{background:#f4f5ef;border:2px solid #72876e;box-shadow:none}
+.care-timeline time,.care-timeline .now{display:block;font-size:13px;font-weight:650;white-space:nowrap}
+.care-timeline .event{font-size:10px;color:var(--muted);white-space:nowrap}
+.care-gap{position:absolute;z-index:2;top:-14px;left:50%;width:100%;text-align:center;font-size:10px;white-space:nowrap;color:#556c50}
+.care-timeline{margin-top:26px}
+.care-note{font-size:11px;color:var(--muted);margin:16px 0 0!important;line-height:1.7}
+.care-reflection{border-top:1px solid var(--line);margin-top:35px;padding-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,5vw,52px);align-items:start}
+.care-reflection h3{font-size:clamp(22px,3vw,31px);margin:0}
+.care-reflection .desc{margin:0}
+@media(max-width:760px){.care-layout,.care-reflection{grid-template-columns:1fr}.care-layout{gap:20px}.care-record{padding:24px 18px}.care-photo img{aspect-ratio:5/3}.care-reflection{margin-top:28px;padding-top:23px;gap:12px}.care-timeline time,.care-timeline .now{font-size:12px}}
+@media(max-width:350px){.care-record{padding:19px 12px}.care-gap{font-size:9px}.care-timeline .event{font-size:9px}}
+
 </style>
 </head>
 <body>
@@ -77,6 +112,23 @@ header{border-color:#dedfd6}header .wrap{padding-block:19px}.wordmark{font-weigh
 <article class="feature-row"><div class="art cool" role="img" aria-label="色の濃淡で活動を振り返る記録の可視化イメージ"><div class="art-inner" aria-hidden="true"><p class="micro">記録の振り返り</p><div class="art-title">積み重ねが、見える。</div><div class="heat"><i class="lv0"></i><i class="lv1"></i><i class="lv3"></i><i class="lv2"></i><i class="lv1"></i><i class="lv2"></i><i class="lv2"></i><i class="lv2"></i><i class="lv3"></i><i class="lv2"></i><i class="lv3"></i><i class="lv0"></i><i class="lv0"></i><i class="lv1"></i><i class="lv0"></i><i class="lv0"></i><i class="lv3"></i><i class="lv1"></i><i class="lv3"></i><i class="lv2"></i><i class="lv3"></i><i class="lv3"></i><i class="lv2"></i><i class="lv1"></i><i class="lv2"></i><i class="lv2"></i><i class="lv0"></i><i class="lv0"></i><i class="lv2"></i><i class="lv3"></i><i class="lv0"></i><i class="lv0"></i><i class="lv1"></i><i class="lv3"></i><i class="lv2"></i><i class="lv3"></i><i class="lv1"></i><i class="lv3"></i><i class="lv2"></i><i class="lv3"></i><i class="lv2"></i><i class="lv3"></i><i class="lv1"></i><i class="lv2"></i><i class="lv2"></i><i class="lv0"></i><i class="lv0"></i><i class="lv3"></i><i class="lv1"></i><i class="lv0"></i><i class="lv0"></i><i class="lv1"></i><i class="lv3"></i><i class="lv2"></i><i class="lv1"></i><i class="lv2"></i><i class="lv3"></i><i class="lv2"></i><i class="lv3"></i><i class="lv2"></i><i class="lv3"></i><i class="lv0"></i><i class="lv0"></i><i class="lv2"></i><i class="lv0"></i><i class="lv0"></i><i class="lv3"></i><i class="lv1"></i><i class="lv3"></i><i class="lv2"></i></div><div class="legend">少ない <i></i><i></i><i></i><i></i> 多い</div></div></div><div><div class="feature-index">03　分析</div><h3>続けてきた日々が、<br>ひと目でわかる。</h3><p class="desc">実施率や記録の推移をグラフで確認。日々の変化を振り返ることで、自分に合ったペースが見えてきます。できなかった日があっても、また今日から。</p></div></article>
 <p class="micro">掲載している画面・数値は説明用のイメージであり、実際のアプリ画面とは異なります。</p>
 </section>
+<section id="everyday-care" class="care-story" aria-labelledby="care-heading">
+<div class="lp-wrap">
+<div class="care-intro"><p class="kicker">暮らしの記録</p><h2 id="care-heading">あれ、もう１か月も<br>たっていたんだ。</h2><p class="desc">排水口の掃除、シーツの交換、換気扇のフィルター。毎日ではないからこそ、最後にやった日を忘れがちです。やったときに記録しておくだけで、次に気になったとき、前回からどれくらいたったかを振り返れます。</p></div>
+<div class="care-layout">
+<figure class="care-photo"><img src="https://images.unsplash.com/photo-1723902499497-335511f060cb?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" srcset="https://images.unsplash.com/photo-1723902499497-335511f060cb?auto=format&amp;fit=crop&amp;w=640&amp;q=78 640w, https://images.unsplash.com/photo-1723902499497-335511f060cb?auto=format&amp;fit=crop&amp;w=1200&amp;q=82 1200w" sizes="(max-width:760px) 100vw, 50vw" alt="窓辺の明るいキッチンとシンク" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>毎日の暮らしにある、ちょっと忘れがちな家事。</figcaption></figure>
+<div class="care-record">
+<p class="care-label">前回の記録を振り返ると</p><h3>排水口の掃除</h3><div class="care-elapsed">34<span>日前</span></div><p class="care-thought">「そろそろ、掃除しようかな。」</p>
+<div class="care-history"><h4>これまでに掃除した日</h4><ol class="care-timeline" aria-label="記録例：9月12日、28日後の10月10日、34日後の11月13日に掃除。12月17日は前回から34日後。">
+<li><span class="care-gap">28日</span><span class="point" aria-hidden="true"></span><time datetime="2026-09-12">9/12</time><span class="event">掃除</span></li>
+<li><span class="care-gap">34日</span><span class="point" aria-hidden="true"></span><time datetime="2026-10-10">10/10</time><span class="event">掃除</span></li>
+<li><span class="care-gap">34日</span><span class="point" aria-hidden="true"></span><time datetime="2026-11-13">11/13</time><span class="event">掃除</span></li>
+<li><span class="point" aria-hidden="true"></span><time datetime="2026-12-17">12/17</time><span class="event">確認した日</span></li>
+</ol></div>
+<p class="care-note">架空の記録をもとにした説明図です。実際のアプリ画面や自動推奨機能を示すものではありません。</p>
+</div></div>
+<div class="care-reflection"><h3>自分に合う間隔が、<br>少しずつ見えてくる。</h3><p class="desc">前回は４週間ほど、その前後は１か月くらい。記録を見返すと、これまでどんなペースで掃除していたかがわかります。汚れ具合や使い方も考えながら、次にやるタイミングを自分で見つける。記録するだけで、暮らしを見直すきっかけになります。</p></div>
+</div></section>
 <section class="usecases"><div class="lp-wrap section-space"><p class="kicker">暮らしの中で</p><h2>自分のために。<br>家族のために。</h2><p class="desc">記録することは、人それぞれ。あなたの暮らしに合わせて使えます。</p><div class="photo-grid"><figure class="photo-story large"><img class="" src="https://images.unsplash.com/photo-1774398631508-e8e7f3391ff4?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" srcset="https://images.unsplash.com/photo-1774398631508-e8e7f3391ff4?auto=format&amp;fit=crop&amp;w=640&amp;q=78 640w, https://images.unsplash.com/photo-1774398631508-e8e7f3391ff4?auto=format&amp;fit=crop&amp;w=1200&amp;q=82 1200w, https://images.unsplash.com/photo-1774398631508-e8e7f3391ff4?auto=format&amp;fit=crop&amp;w=1800&amp;q=82 1800w" sizes="(max-width:760px) 100vw, 55vw" alt="コーヒーを傍らに本を読むひととき" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption><h3>一日、10ページの読書。</h3><p>読書や勉強に。少しずつ続けた時間は、あとから振り返ると嬉しいものです。</p></figcaption></figure><div><figure class="photo-story"><img class="" src="https://images.unsplash.com/photo-1780540771752-b4435e425e53?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" srcset="https://images.unsplash.com/photo-1780540771752-b4435e425e53?auto=format&amp;fit=crop&amp;w=640&amp;q=78 640w, https://images.unsplash.com/photo-1780540771752-b4435e425e53?auto=format&amp;fit=crop&amp;w=1200&amp;q=82 1200w, https://images.unsplash.com/photo-1780540771752-b4435e425e53?auto=format&amp;fit=crop&amp;w=1800&amp;q=82 1800w" sizes="(max-width:760px) 100vw, 55vw" alt="木漏れ日の中を歩く人" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption><h3>今日は、少し長めに歩いた。</h3><p>散歩や筋トレ。回数や時間を残して、自分なりのペースを見つける。</p></figcaption></figure><figure class="photo-story"><img class="" src="https://images.unsplash.com/photo-1528467279403-46af96c37ab3?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" srcset="https://images.unsplash.com/photo-1528467279403-46af96c37ab3?auto=format&amp;fit=crop&amp;w=640&amp;q=78 640w, https://images.unsplash.com/photo-1528467279403-46af96c37ab3?auto=format&amp;fit=crop&amp;w=1200&amp;q=82 1200w, https://images.unsplash.com/photo-1528467279403-46af96c37ab3?auto=format&amp;fit=crop&amp;w=1800&amp;q=82 1800w" sizes="(max-width:760px) 100vw, 55vw" alt="窓辺の植物に水をやる人" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption><h3>水やりは、何日前？</h3><p>植物の手入れや掃除にも。次にいつやるか考えるとき、前回の記録が役に立ちます。</p></figcaption></figure></div></div></div></section>
 <section class="lp-wrap section-space"><p class="kicker">使い方</p><h2>はじめ方は、3ステップ。</h2><div class="steps"><article class="step"><span>01</span><h3>習慣を登録</h3><p>記録したいことを追加。目標量や頻度は、自分の生活に合わせて設定。</p></article><article class="step"><span>02</span><h3>やったら記録</h3><p>実施状況や数量を記録するだけ。必要ならリマインダーを設定して、忘れにくく。</p></article><article class="step"><span>03</span><h3>ときどき振り返る</h3><p>連続日数や実施率を確認。自分のペースを見つけて、また一歩ずつ。</p></article></div></section>
 <section class="lp-wrap" aria-labelledby="privacy-heading"><div class="privacy-band"><div><p class="kicker">データの取り扱い</p><h2 id="privacy-heading">あなたの記録は、<br>あなたの手元に。</h2><p class="desc">気軽に使えることも、安心して記録できることも大切にしています。</p><a href="privacy.html">プライバシーポリシーを見る</a></div><div class="privacy-points">
@@ -93,6 +145,6 @@ header{border-color:#dedfd6}header .wrap{padding-block:19px}.wordmark{font-weigh
 </div></section>
 <section class="finalcta"><div class="brandline"><span class="appmark" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M5 14l6 6L23 8" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>いつきろ</div><h2>今日の小さな一歩を、<br>記録しよう。</h2><p class="desc">まずは、ひとつ。今日やったことから。</p><div class="actions"><a class="cta" href="../support.html">お問い合わせ・サポート <span aria-hidden="true">↗</span></a></div><span class="statusline">Google Play公開準備中</span></section>
 </main>
-<footer class="lp-footer"><div class="wrap small">© 2026 yohacu. · 暮らしに、余白をつくる。<p><a href="privacy.html">いつきろのプライバシーポリシー</a> ／ <a href="../support.html">お問い合わせ</a> ／ <a href="../index.html">ホーム</a></p></div><div class="wrap small" style="font-size:11px">Photography: <a href="https://unsplash.com/photos/doS_ZDtfjzw">Kelly Sikkema</a> · <a href="https://unsplash.com/photos/9BQGmB-0iQs">Mackenzie TerHaar</a> · <a href="https://unsplash.com/photos/or4xDwcxtAs">Eldhose Kuriyan</a> · <a href="https://unsplash.com/photos/EOJRrenjc4c">Cassidy Phillips</a> / Unsplash</div></footer>
+<footer class="lp-footer"><div class="wrap small">© 2026 yohacu. · 暮らしに、余白をつくる。<p><a href="privacy.html">いつきろのプライバシーポリシー</a> ／ <a href="../support.html">お問い合わせ</a> ／ <a href="../index.html">ホーム</a></p></div><div class="wrap small" style="font-size:11px">Photography: <a href="https://unsplash.com/photos/doS_ZDtfjzw">Kelly Sikkema</a> · <a href="https://unsplash.com/photos/9BQGmB-0iQs">Mackenzie TerHaar</a> · <a href="https://unsplash.com/photos/or4xDwcxtAs">Eldhose Kuriyan</a> · <a href="https://unsplash.com/photos/EOJRrenjc4c">Cassidy Phillips</a> · <a href="https://unsplash.com/photos/a-kitchen-with-a-sink-and-a-dishwasher-DVBcUKc02LU">Taylor Friehl</a> / Unsplash</div></footer>
 </body>
 </html>
