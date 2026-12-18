@@ -89,3 +89,8 @@ header.brand{border:none}
 .care-example-row strong{font-size:clamp(15px,1.6vw,18px);font-weight:700;line-height:1.4}
 .care-example-row span{font-size:clamp(12px,1.4vw,14px);color:#56645f}
 .care-example figcaption{text-align:center;font-size:11px;line-height:1.6;color:var(--muted);margin-top:9px}
+/* Replaceable product concept artwork on the brand homepage. */
+.app-screen.home-mana-concept{background:#ebebe2;padding:0;gap:8px}
+.home-mana-concept .screen-zoom{max-width:none}
+.spread .home-mana-concept img{max-width:none;border:none;border-radius:4px;box-shadow:none;aspect-ratio:1;object-fit:cover}
+.home-mana-concept figcaption{padding:0 12px 12px}
