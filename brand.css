@@ -80,3 +80,12 @@ header.brand{border:none}
 .screen-care .screen-zoom,.screen-analysis .screen-zoom{max-width:none}
 .screen-zoom:focus-visible{outline:3px solid #287a51;outline-offset:4px}
 @media(max-width:520px){.analysis-screens{grid-template-columns:1fr;gap:16px}.analysis-screens .screen-zoom{max-width:320px}}
+
+/* Real app's record-list style, with anonymous sample values for the household story.
+   This is explicitly labeled an example, not an Android capture. */
+.care-example{margin:0;color:#202725}
+.care-example-screen{display:grid;gap:4px;padding:7px;background:#fafafa;border:1px solid #dee7e2;border-radius:12px;font:16px/1.35 system-ui,-apple-system,"Noto Sans JP",sans-serif;letter-spacing:normal}
+.care-example-row{background:#f1f2f1;border:1px solid #dee7e2;border-radius:12px;padding:8px 11px;display:grid;gap:2px;text-align:left}
+.care-example-row strong{font-size:clamp(15px,1.6vw,18px);font-weight:700;line-height:1.4}
+.care-example-row span{font-size:clamp(12px,1.4vw,14px);color:#56645f}
+.care-example figcaption{text-align:center;font-size:11px;line-height:1.6;color:var(--muted);margin-top:9px}
