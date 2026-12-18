@@ -13,7 +13,7 @@
 .mana-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:15px}
 .mana-thumbs button{font:inherit;color:#44574a;border:none;background:transparent;cursor:pointer;padding:0;text-align:center;min-width:0;font-size:11px;line-height:1.4}
 .mana-thumbs img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#e4e9f1;border:2px solid transparent;border-radius:4px;margin-bottom:6px}
-.mana-thumbs button[data-kind=app] img{object-fit:contain;padding:5px}
+.mana-thumbs button[data-kind=app] img,.mana-thumbs button[data-kind=design] img{object-fit:contain;padding:5px}
 .mana-thumbs button[aria-pressed=true] img{border-color:#386a51;box-shadow:0 0 0 1px #386a51}
 .mana-thumbs button[aria-pressed=true]{font-weight:700;color:var(--green)}
 .mana-thumbs button:focus-visible{outline:2px solid var(--green);outline-offset:4px}
@@ -86,3 +86,9 @@
 }
 @media(max-width:360px){.mana-thumbs button{font-size:9px}.mana-tagline{font-size:29px}.mana-intro h1{font-size:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.screen-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;width:100%}.screen-pair a{min-width:0;max-width:none}.progress-pair{padding:clamp(12px,2.5vw,30px)}
+@media(max-width:820px){
+.mana-thumbs{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:23%;overflow-x:auto;scroll-snap-type:x proximity;padding:3px 2px 9px;scrollbar-width:thin;scrollbar-color:#a6b6aa transparent}
+.mana-thumbs button{scroll-snap-align:start}
+}

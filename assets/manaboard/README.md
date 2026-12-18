@@ -1,5 +1,6 @@
-# ManaBoard product illustrations — temporary gallery assets
-- concept-front.webp — front view of proposed tabletop e-paper enclosure, five tactile buttons, example checklist.
-- concept-desk.webp — the same proposed design on a study desk alongside a workbook.
-Both created using the built-in image generation tool, as preliminary product concept illustrations; not photographs of an existing device. The depicted dimensions, case, stand, screen layout, and finish are illustrative rather than confirmed hardware specifications.
-When the real device is ready, replace both image files with actual photographs using the same filenames (square crops recommended, 950×950 or larger). Update the gallery captions, image alt text, homepage caption, and FAQ referring to concept illustrations in manaboard/index.html and index.html. The app screenshots in assets/screens remain separate actual captures.
+# ManaBoard product illustrations
+- concept-front.webp — front view of the proposed device, based on the supplied December 18 design.
+- concept-desk.webp — matching concept on a study desk.
+- device-design.webp — supplied original design, resized for the web.
+The two lifestyle images are generated concept illustrations, not photographs of an existing product. The enclosure, dimensions and finish are not final. The reference shows a landscape monochrome display and five large buttons: 人 / 表示 / ▲ / ▼ / ✓ (green).
+When the real device is ready, replace the concept images with actual photographs using the same filenames (square crops, 950×950 or larger), update captions, alt text and FAQ in manaboard/index.html and index.html. The app screenshots in assets/screens are separate actual captures, cropped to exclude nicknames.

@@ -9,7 +9,7 @@
     image.src = button.dataset.src;
     image.alt = button.dataset.alt;
     caption.textContent = button.dataset.caption;
-    stage.classList.toggle('app-view', button.dataset.kind === 'app');
+    stage.classList.toggle('app-view', button.dataset.kind !== 'concept');
     for (const b of buttons) b.setAttribute('aria-pressed', String(b === button));
   }
   buttons.forEach((b, i) => {
