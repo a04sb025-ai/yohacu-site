@@ -11,11 +11,36 @@
 <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../brand.css">
 <style>
 .journal{max-width:770px;margin:0 auto;padding:44px 22px 70px}.journal h1{font-size:clamp(29px,5.4vw,46px);line-height:1.42;letter-spacing:.01em;margin:15px 0 18px}.journal h2{font-size:clamp(21px,3.8vw,26px);margin:44px 0 14px;line-height:1.55}.journal p,.journal li{font-size:16px;line-height:1.95}.journal .intro{font-size:18px}.journal .meta{font-size:13px;color:#626960;letter-spacing:.04em}.journal figure{margin:30px 0}.journal figure img{display:block;width:100%;max-height:480px;object-fit:contain;background:#eeede5;border-radius:12px}.journal figcaption{font-size:13px;color:#626960;margin-top:9px}.journal .next{padding:22px 26px;background:#eeefe7;border-radius:12px;margin:38px 0}.journal .next h2{margin:0 0 10px}.journal .back{font-size:14px}.journal a{color:inherit;text-underline-offset:4px}
+.journal-index{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 38px}.journal-index a{padding:8px 14px;border:1px solid #c8cec0;border-radius:999px;font-size:14px;text-decoration:none;background:#fbfaf6}.journal-index a:first-child{background:#e5eadc}.journal article+article{border-top:1px solid #d4d9ce;padding-top:40px;margin-top:58px}.journal .costs{list-style:none;padding:0;border:1px solid #d4d9ce;border-radius:12px;overflow:hidden;margin:18px 0}.journal .costs li{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;padding:14px 16px;margin:0;border-bottom:1px solid #d4d9ce}.journal .costs li:last-child{border:0;background:#eeefe7}.journal .small-note{font-size:14px;color:#626960}.journal .milestones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}.journal .milestones div{border-radius:12px;border:1px solid #d4d9ce;padding:16px;background:#fff}.journal .milestones span{display:block;font-size:13px;color:#626960}.journal .milestones strong{font-size:16px;display:block;margin-top:4px;line-height:1.5}@media(max-width:480px){.journal .milestones{grid-template-columns:1fr}.journal-index a{font-size:14px}}
 </style>
 </head><body>
 <header class="brand"><div class="frame"><a class="wordmark" href="../index.html">yohacu.</a><nav aria-label="メイン"><a href="../index.html#products">プロダクト</a><a href="index.html">まなボード</a><a href="../support.html">サポート</a></nav></div></header>
 <main class="journal">
 <p class="back"><a href="index.html">まなボード</a> / 開発日誌</p>
+<nav class="journal-index" aria-label="開発日誌一覧"><a href="#day-02">#02 部品選びと最初の動作確認</a><a href="#day-01">#01 開発を始めた理由</a></nav>
+<article id="day-02">
+<p class="meta"><time datetime="2026-12-22">2026.12.22</time>　｜　開発日誌 #02</p>
+<h1>部品をそろえて、まずは5つのボタンが反応するところまで。</h1>
+<p class="intro">電子ペーパーの到着を待つ間に、届いたESP32を使って小さな試作を始めました。まだ学習画面を表示できる状態ではありませんが、手元の部品を使って少しずつ、できることを増やしています。</p>
+<div class="milestones" aria-label="現在の試作状況"><div><span>確認できたこと</span><strong>スマホからプログラムを書き込む</strong></div><div><span>確認できたこと</span><strong>自宅のWi-Fiで無線更新</strong></div><div><span>次の工程</span><strong>電子ペーパーに学習画面を表示</strong></div></div>
+<h2>試作1号機の部品を選ぶ</h2>
+<p>子どもが机に置いて使うなら、ある程度文字が大きく見えることと、持ち運べるサイズであることを両立したい。今回は3.97インチ、800×480の白黒電子ペーパーを選びました。制御用の基板はWi-Fiを使えるESP32-S3です。</p>
+<p>まず購入したのはこの2つです。</p>
+<ul class="costs"><li><span>電子ペーパー（3.97インチ・白黒）</span><strong>5,736円</strong></li><li><span>ESP32-S3開発ボード</span><strong>3,660円</strong></li><li><strong>ここまでの購入額</strong><strong>9,396円</strong></li></ul>
+<p class="small-note">送料込みの購入額。手持ちのブレッドボード、タクトスイッチ、配線なども活用しています。電源回路やケースなどは含まず、完成品の原価や販売価格ではありません。</p>
+<h2>スマホだけでも、少しずつ開発できる</h2>
+<p>ESP32が届いたので、まずはAndroidスマホからUSBでプログラムを書き込み、起動と応答を確認しました。次はWi-Fi経由で更新できないか試すことに。</p>
+<p>最初にESP32専用のWi-Fiへ直接つなぐ方法を試したのですが、スマホからの接続が不安定でした。そこで自宅のWi-Fiを使う方法に切り替えました。設定を保存して電源を入れ直しても、再接続できるところまで確認できました。</p>
+<p>同じ版のプログラムを無線で書き込む基本試験も成功しました。まだ連続更新や通信が途中で切れた場合の復旧は検証していませんが、今後の試作で毎回USBをつなぎ直さずに済む可能性が出てきました。</p>
+<h2>ボタンの配線でさっそくつまずく</h2>
+<p>まなボードでは、子どもを切り替える、表示を変える、上・下へ移動する、完了を記録する、という5つの操作を物理ボタンで行う予定です。手持ちのスイッチをブレッドボードにつないで、それぞれ反応することを確認しました。</p>
+<p>ただ、配線をきれいにまとめようとつなぎ直すと、今度は反応しないボタンが出てきたり。四端子のスイッチは内部でどこがつながっているのか、共通のGND（基準となる端子）をまとめられるか、といった内容をChatGPTと確認しながら試しています。開発中という感じの、まだまだ仮の配線です。</p>
+<p>最初はUSB給電で試作します。電池でどれだけ使えるのかは実際に測ってから判断するつもりです。</p>
+<div class="next"><h2>次回は、いよいよ画面表示へ</h2><p>電子ペーパーとの接続を確認して、日本語で今日の課題を表示するところから始めます。そのあとで、子どもがボタンで課題を選び、完了と取り消しをできるかを試します。</p></div>
+<p>一つずつ実際に動くところを確かめて、子どもが自分で使える道具に近づけていきます。</p>
+<p><a href="#day-01">第1回：開発を始めた理由を読む</a></p>
+</article>
+
 <article id="day-01">
 <p class="meta"><time datetime="2026-12-19">2026.12.19</time>　｜　開発日誌 #01</p>
 <h1>3児の父がChatGPTと一緒に、子どもの学習専用端末を作る。</h1>
@@ -33,7 +58,7 @@
 <figure><img src="../assets/manaboard/concept-child-check.webp" alt="学習を終えた子どもが物理ボタンで完了を記録する利用イメージ" width="950" height="950" loading="lazy"><figcaption>子どもが自分で完了を記録する利用イメージ（イラスト）。</figcaption></figure>
 <h2>ChatGPTと一緒に作る</h2>
 <p>家庭での困りごとを出発点に、仕様の整理からアプリや端末の設計、プログラム、試作までAIと一緒に進めます。AIの提案をそのまま信じるのではなく、実際の部品を使って動作を確かめながら改善していくつもりです。</p>
-<div class="next"><h2>次回は、ハードウェア編</h2><p>ESP32や物理ボタン、電子ペーパーなどの部品を使って、専用端末を形にしていきます。できたことも、うまくいかなかったことも、費用とあわせて記録していきます。</p></div>
+<div class="next"><h2><a href="#day-02">次回は、ハードウェア編</a></h2><p>ESP32や物理ボタン、電子ペーパーなどの部品を使って、専用端末を形にしていきます。できたことも、うまくいかなかったことも、費用とあわせて記録していきます。</p></div>
 <p>完成までの過程を楽しんでいただけたらうれしいです。</p>
 <p><a href="index.html">まなボードの製品紹介を見る →</a></p>
 </article></main>
