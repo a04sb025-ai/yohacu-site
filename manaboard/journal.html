@@ -22,24 +22,29 @@
 <p class="meta"><time datetime="2026-12-22">2026.12.22</time>　｜　開発日誌 #02</p>
 <h1>部品をそろえて、まずは5つのボタンが反応するところまで。</h1>
 <p class="intro">電子ペーパーの到着を待つ間に、届いたESP32を使って小さな試作を始めました。まだ学習画面を表示できる状態ではありませんが、手元の部品を使って少しずつ、できることを増やしています。</p>
-<figure><a href="../assets/manaboard/prototype-022.webp"><img src="../assets/manaboard/prototype-022.webp" style="height:auto" width="1080" height="714" alt="手に持った試作機。左にESP32、右に5つのボタンが並ぶ。" decoding="async"></a><figcaption>画面が届く前のまなボード。指を置いてみると、ボタンの間隔が気になってきます。</figcaption></figure>
+<figure><a href="../assets/manaboard/prototype-022.webp"><img src="../assets/manaboard/prototype-022.webp" style="height:auto" width="1080" height="714" alt="手に持った試作機。左にESP32、右に5つのボタンが並ぶ。" decoding="async"></a><figcaption>画面が届く前のまなボード。5つのボタンを押しやすくするために、配線を試行錯誤しているところです。</figcaption></figure>
 <div class="milestones" aria-label="現在の試作状況"><div><span>確認できたこと</span><strong>スマホからプログラムを書き込む</strong></div><div><span>確認できたこと</span><strong>自宅のWi-Fiで無線更新</strong></div><div><span>次の工程</span><strong>電子ペーパーに学習画面を表示</strong></div></div>
 <h2>試作1号機の部品を選ぶ</h2>
 <p>子どもが机に置いて使うなら、ある程度文字が大きく見えることと、持ち運べるサイズであることを両立したい。今回は3.97インチ、800×480の白黒電子ペーパーを選びました。制御用の基板はWi-Fiを使えるESP32-S3です。</p>
 <p>まず購入したのはこの2つです。</p>
-<ul class="costs"><li><span>電子ペーパー（3.97インチ・白黒）</span><strong>5,736円</strong></li><li><span>ESP32-S3開発ボード</span><strong>3,660円</strong></li><li><strong>ここまでの購入額</strong><strong>9,396円</strong></li></ul>
+<ul class="costs"><li><span>電子ペーパー（3.97インチ・白黒）</span><strong>5,736円</strong></li><li><span>ESP32-S3開発ボード</span><strong>3,660円</strong></li><li><strong>この2点の合計</strong><strong>9,396円</strong></li></ul>
 <p class="small-note">送料込みの購入額。手持ちのブレッドボード、タクトスイッチ、配線なども活用しています。電源回路やケースなどは含まず、完成品の原価や販売価格ではありません。</p>
-<figure><a href="https://www.waveshare.com/product/3.97inch-e-paper-hat-plus.htm"><img src="https://www.waveshare.com/img/devkit/LCD/3.97inch-e-Paper/3.97inch-e-Paper-details-1.jpg" width="960" height="620" style="height:auto" referrerpolicy="no-referrer" alt="Waveshareの3.97インチ電子ペーパーの正面写真"></a><figcaption><a href="https://www.waveshare.com/product/3.97inch-e-paper-hat-plus.htm">参考製品・画像出典　Waveshare 3.97inch e-Paper HAT+ の仕様を見る ↗</a></figcaption></figure>
-<p><a href="https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6L6P">千石電商で開発ボードを見る ↗</a><br><small style="overflow-wrap:anywhere">Waveshare ESP32-S3-DEV-KIT-N16R8-M</small></p>
+<figure><a href="https://www.waveshare.com/product/3.97inch-e-paper-hat-plus.htm"><img src="https://www.waveshare.com/img/devkit/LCD/3.97inch-e-Paper/3.97inch-e-Paper-details-1.jpg" width="960" height="620" style="height:auto" referrerpolicy="no-referrer" alt="Waveshareの3.97インチ電子ペーパーの正面写真"></a><figcaption><a href="https://www.waveshare.com/product/3.97inch-e-paper-hat-plus.htm">購入した電子ペーパーの仕様・画像出典　Waveshare 3.97inch e-Paper HAT+（SKU 31063） ↗</a></figcaption></figure>
+<p><a href="https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6L6P">千石電商で開発ボードを見る ↗</a><br><small style="overflow-wrap:anywhere">Waveshare ESP32-S3-DEV-KIT-N16R8-M（SKU 28836）</small></p>
 <h2>スマホだけでも、少しずつ開発できる</h2>
 <p>ESP32が届いたので、まずはAndroidスマホからUSBでプログラムを書き込み、起動と応答を確認しました。次はWi-Fi経由で更新できないか試すことに。</p>
 <p>最初にESP32専用のWi-Fiへ直接つなぐ方法を試したのですが、スマホからの接続が不安定でした。そこで自宅のWi-Fiを使う方法に切り替えました。設定を保存して電源を入れ直しても、再接続できるところまで確認できました。</p>
-<p>同じ版のプログラムを無線で書き込む基本試験も成功しました。まだ連続更新や通信が途中で切れた場合の復旧は検証していませんが、今後の試作で毎回USBをつなぎ直さずに済む可能性が出てきました。</p>
-<h2>ボタンの配線でさっそくつまずく</h2>
+<p>自宅のWi-Fi経由でプログラムを更新して、無事に起動。これで、更新のたびにスマホと基板をUSBケーブルでつなぎ直す手間が省けます。</p>
+<h2>電源を切っても「できた」は残る？</h2>
+<p>せっかく宿題を終えてチェックを入れたのに、電池を替えたら全部元に戻ってしまう。それは困ります。</p>
+<p>そこで、電子ペーパーが届く前に、ESP32だけで試してみました。課題を完了にして、いったん電源を切り、もう一度入れる。ちゃんと完了のままです。今度はチェックを取り消してから電源を入れ直すと、取り消した状態も残っていました。スリープからの復帰も確認できました。</p>
+<h2>5つとも反応した！　と思ったら……</h2>
 <figure><a href="../assets/manaboard/prototype-003.webp"><img src="../assets/manaboard/prototype-003.webp" style="height:auto" width="813" height="1080" alt="ESP32-S3にスイッチを1つ接続したブレッドボード" decoding="async"></a><figcaption>まずはボタンをひとつ。押したことが基板に伝わるかを試しました。</figcaption></figure>
-<p>まなボードでは、子どもを切り替える、表示を変える、上・下へ移動する、完了を記録する、という5つの操作を物理ボタンで行う予定です。手持ちのスイッチをブレッドボードにつないで、それぞれ反応することを確認しました。</p>
-<figure><a href="../assets/manaboard/prototype-017.webp"><img src="../assets/manaboard/prototype-017.webp" style="height:auto" width="1080" height="598" alt="5つのスイッチの上を赤、黄、黒の配線が交差している" decoding="async"></a><figcaption>5つに増やすと、配線がボタンの上を通るように。押しやすくするには、もうひと工夫必要です。</figcaption></figure>
-<p>ただ、配線をきれいにまとめようとつなぎ直すと、今度は反応しないボタンが出てきたり。四端子のスイッチは内部でどこがつながっているのか、共通のGND（基準となる端子）をまとめられるか、といった内容をChatGPTと確認しながら試しています。開発中という感じの、まだまだ仮の配線です。</p>
+<p>まなボードでは、子どもを切り替える、表示を変える、上・下へ移動する、完了を記録する、という5つの操作を物理ボタンで行う予定です。手持ちのスイッチをブレッドボードに並べて、ひとつずつ押してみると、5つとも反応しました！</p>
+<figure><a href="../assets/manaboard/prototype-017.webp"><img src="../assets/manaboard/prototype-017.webp" style="height:auto" width="1080" height="598" alt="5つのスイッチの上を赤、黄、黒の配線が交差している" decoding="async"></a><figcaption>赤や黄色の線がボタンの上を横切っています。</figcaption></figure>
+<p>ところが、配線が邪魔でボタンが押しにくい（笑）。</p>
+<p>押しやすくしようと配線を変えたら、今度はボタンが反応しない。スイッチを90度回してみると、そもそも端子が届きませんでした。</p>
+<p>配線の写真をChatGPTに送りながら、スイッチの4本の端子のうち、どれとどれが中でつながっているのか、一つずつ確認しています。ジャンパー線が届いたら、今度はボタンの上を空けて配線し直す予定です。</p>
 <p>最初はUSB給電で試作します。電池でどれだけ使えるのかは実際に測ってから判断するつもりです。</p>
 <div class="next"><h2>次回は、いよいよ画面表示へ</h2><p>電子ペーパーとの接続を確認して、日本語で今日の課題を表示するところから始めます。そのあとで、子どもがボタンで課題を選び、完了と取り消しをできるかを試します。</p></div>
 <p>一つずつ実際に動くところを確かめて、子どもが自分で使える道具に近づけていきます。</p>
