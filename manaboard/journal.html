@@ -44,7 +44,13 @@
 <figure><a href="../assets/manaboard/prototype-017.webp"><img src="../assets/manaboard/prototype-017.webp" style="height:auto" width="1080" height="598" alt="5つのスイッチの上を赤、黄、黒の配線が交差している" decoding="async"></a><figcaption>赤や黄色の線がボタンの上を横切っています。</figcaption></figure>
 <p>ところが、配線が邪魔でボタンが押しにくい（笑）。</p>
 <p>押しやすくしようと配線を変えたら、今度はボタンが反応しない。スイッチを90度回してみると、そもそも端子が届きませんでした。</p>
-<p>配線の写真をChatGPTに送りながら、スイッチの4本の端子のうち、どれとどれが中でつながっているのか、一つずつ確認しています。ジャンパー線が届いたら、今度はボタンの上を空けて配線し直す予定です。</p>
+<p>配線の写真をChatGPTに送りながら、スイッチの4本の端子のうち、どれとどれが中でつながっているのか、一つずつ確認しました。</p>
+<h2>ジャンパー線を替えて、もう一度</h2>
+<figure><a href="../assets/manaboard/wiring-kit.webp"><img src="../assets/manaboard/wiring-kit.webp" style="height:auto" width="1536" height="1157" loading="lazy" alt="長さの違うU字型ジャンパー線が入ったケース"></a><figcaption>届いたのは、両端がコの字に曲がったジャンパー線。穴の間隔に合わせて長さを選べます。</figcaption></figure>
+<figure><a href="../assets/manaboard/wiring-before.webp"><img src="../assets/manaboard/wiring-before.webp" style="height:auto" width="1536" height="1157" loading="lazy" alt="ブレッドボードの外まで黒い線が大きく輪を描く様子"></a><figcaption>交換前。ボタンの上を空けようとしたら、今度は黒い線がこんなに大回り。</figcaption></figure>
+<p>写真の下側に並ぶ黒い線は、どれも同じGND（マイナス側）につながっています。そこで、ボタンのすぐ下にある青いラインまで、短い線でまっすぐつなぎました。</p>
+<figure><a href="../assets/manaboard/wiring-after.webp"><img src="../assets/manaboard/wiring-after.webp" style="height:auto" width="1536" height="1157" loading="lazy" alt="5つのボタンから短い青い線が下の共通レールに伸びている"></a><figcaption>交換後。5本の青い線がきれいに並び、ボタンの上もすっきりしました。</figcaption></figure>
+<p>前に配線を変えたときは反応しなくなったので、今回もひとつずつ押して確認。子どもの切り替え、表示の切り替え、上、下、完了。今度は5つとも正常に反応しました！</p>
 <p>最初はUSB給電で試作します。電池でどれだけ使えるのかは実際に測ってから判断するつもりです。</p>
 <div class="next"><h2>次回は、いよいよ画面表示へ</h2><p>電子ペーパーとの接続を確認して、日本語で今日の課題を表示するところから始めます。そのあとで、子どもがボタンで課題を選び、完了と取り消しをできるかを試します。</p></div>
 <p>一つずつ実際に動くところを確かめて、子どもが自分で使える道具に近づけていきます。</p>
